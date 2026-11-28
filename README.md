@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # og-image-check
 
@@ -19,6 +19,8 @@ library only.
 - [Usage](#usage)
 - [FAQ](#faq)
 - [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -115,6 +117,23 @@ No JavaScript execution. If the `og:image` tag is built with JavaScript in
 the browser, this script does not see it (the same reading limit most
 share crawlers have). It covers PNG, JPEG, GIF and WEBP. AVIF dimension
 parsing is not implemented here.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é meta tags?](https://lucasferrazseo.com/glossario/meta-tags/) (glossary entry, Lucas Ferraz SEO): what meta tags are, which ones Google uses and how to check them.
+- [Gerador de meta tags](https://lucasferrazseo.com/ferramentas/gerador-de-meta-tags/) (free online tool, Lucas Ferraz SEO): turns 12 fields into title, description and Open Graph tags ready to copy.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure): CLI that estimates title and meta description width in pixels.
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI that checks heading hierarchy: single H1, no skipped levels, empty headings.
+- [jsonld-graph-check](https://github.com/LucasFerrazSEO/jsonld-graph-check): CLI that validates a JSON-LD @graph: duplicate @id, dangling references, isolated nodes.
+- [faq-schema-parity-check](https://github.com/LucasFerrazSEO/faq-schema-parity-check): CLI that compares the visible FAQ in the HTML with the FAQPage in the JSON-LD.
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Verified list of free and open source SEO tools by task, with license and limits.
 
 ## Contributing
 
