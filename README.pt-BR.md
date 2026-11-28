@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # og-image-check
 
@@ -19,6 +19,8 @@ de link. Usa só a biblioteca padrão do Python.
 - [Uso](#uso)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -113,6 +115,23 @@ Sem execução de JavaScript. Se a tag `og:image` é montada via JavaScript
 no navegador, este script não vê (o mesmo limite de leitura que a maioria
 dos crawlers de compartilhamento também tem). Cobre PNG, JPEG, GIF e WEBP.
 AVIF não tem parsing de dimensão implementado aqui.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é meta tags?](https://lucasferrazseo.com/glossario/meta-tags/) (verbete do glossário da Lucas Ferraz SEO): o que são meta tags, quais o Google usa e como conferir.
+- [Gerador de meta tags](https://lucasferrazseo.com/ferramentas/gerador-de-meta-tags/) (ferramenta on-line gratuita da Lucas Ferraz SEO): transforma 12 campos em title, description e Open Graph para copiar.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure): CLI que estima a largura do title e da meta description em pixels.
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI que confere a hierarquia de headings: H1 único, sem nível pulado, sem heading vazio.
+- [jsonld-graph-check](https://github.com/LucasFerrazSEO/jsonld-graph-check): CLI que valida um @graph JSON-LD: @id duplicado, referência solta, nó isolado.
+- [faq-schema-parity-check](https://github.com/LucasFerrazSEO/faq-schema-parity-check): CLI que compara o FAQ visível no HTML com o FAQPage do JSON-LD.
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Lista conferida de ferramentas de SEO gratuitas e de código aberto por tarefa, com licença e limites.
 
 ## Como contribuir
 
