@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "og-image-check"
+abstract: "og:image checker: verifies that a URL's Open Graph image exists and measures its real width and height against a minimum, before the link is shared. Python CLI, no dependencies, by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/og-image-check"
+url: "https://lucasferrazseo.com/glossario/meta-tags/"
+keywords:
+  - cli
+  - link-preview
+  - meta-tags
+  - og-image
+  - open-graph
+  - python
+  - seo
+  - social-media

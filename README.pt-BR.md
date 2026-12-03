@@ -11,6 +11,8 @@ de largura) antes de aparecer cortada ou pixelada em um compartilhamento
 no WhatsApp, no LinkedIn ou em qualquer outro lugar que renderize um card
 de link. Usa só a biblioteca padrão do Python.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Como funciona](#como-funciona)
