@@ -11,6 +11,8 @@ before it shows up cropped or pixelated when shared on WhatsApp, LinkedIn
 or anywhere else that renders a link card. It uses the Python standard
 library only.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [How it works](#how-it-works)

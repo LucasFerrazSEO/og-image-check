@@ -11,6 +11,8 @@ ancho y alto reales. Indica si la imagen cumple el mínimo recomendado
 en WhatsApp, LinkedIn o cualquier otro lugar que muestre una tarjeta de
 enlace. Usa solo la biblioteca estándar de Python.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Cómo funciona](#cómo-funciona)
