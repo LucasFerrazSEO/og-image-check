@@ -13,8 +13,28 @@ library only.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line `og:image` checker |
+| Who it is for | Site owners, developers and editors who want correct link cards when a page is shared |
+| Problem it solves | A missing or small share image shows up cropped or pixelated in the link card |
+| What it checks | Presence of `og:image` (falls back to `twitter:image`), real width and height from the file header, minimum width (1200px by default) |
+| Input | Page URL |
+| Output | Terminal report with the image URL, dimensions and the width check |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Your machine, it downloads the page HTML and then the image |
+| Report language | Brazilian Portuguese |
+| Related surfaces | Link cards on WhatsApp, LinkedIn and other platforms that render shared links |
+| Limitations | It does not execute JavaScript and does not read AVIF dimensions |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [How it works](#how-it-works)
 - [Requirements](#requirements)
 - [Installation](#installation)

@@ -13,8 +13,28 @@ enlace. Usa solo la biblioteca estándar de Python.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Herramienta de línea de comandos que verifica la `og:image` |
+| Para quién es | Propietarios de sitios, desarrolladores y editores que quieren una tarjeta de enlace correcta cuando se comparte la página |
+| Problema que resuelve | Una imagen para compartir ausente o pequeña aparece recortada o pixelada en la tarjeta del enlace |
+| Qué verifica | Presencia de la `og:image` (con `twitter:image` como alternativa), ancho y alto reales a partir de la cabecera del archivo, ancho mínimo (1200px por defecto) |
+| Entrada | URL de la página |
+| Salida | Informe en la terminal con la URL de la imagen, las dimensiones y la verificación del ancho |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | En tu equipo, descarga el HTML de la página y después la imagen |
+| Idioma del informe | Portugués de Brasil |
+| Superficies relacionadas | Tarjetas de enlace en WhatsApp, LinkedIn y otras plataformas que muestran enlaces compartidos |
+| Limitaciones | No ejecuta JavaScript y no lee las dimensiones de AVIF |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Cómo funciona](#cómo-funciona)
 - [Requisitos](#requisitos)
 - [Instalación](#instalación)
