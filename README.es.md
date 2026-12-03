@@ -29,7 +29,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Tarjetas de enlace en WhatsApp, LinkedIn y otras plataformas que muestran enlaces compartidos |
 | Limitaciones | No ejecuta JavaScript y no lee las dimensiones de AVIF |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
