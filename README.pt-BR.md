@@ -13,8 +13,28 @@ de link. Usa só a biblioteca padrão do Python.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Ferramenta de linha de comando que confere a `og:image` |
+| Para quem é | Donos de site, desenvolvedores e editores que querem o card do link certo quando a página é compartilhada |
+| Problema que resolve | Uma imagem de compartilhamento ausente ou pequena aparece cortada ou pixelada no card do link |
+| O que verifica | Presença da `og:image` (com `twitter:image` como alternativa), largura e altura reais pelo cabeçalho do arquivo, largura mínima (1200px por padrão) |
+| Entrada | URL da página |
+| Saída | Relatório no terminal com a URL da imagem, as dimensões e a conferência da largura |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Na sua máquina, baixa o HTML da página e depois a imagem |
+| Idioma do relatório | Português do Brasil |
+| Superfícies relacionadas | Cards de link no WhatsApp, no LinkedIn e em outras plataformas que mostram links compartilhados |
+| Limitações | Não executa JavaScript e não lê as dimensões de AVIF |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Como funciona](#como-funciona)
 - [Requisitos](#requisitos)
 - [Instalação](#instalação)
