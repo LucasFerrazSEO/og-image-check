@@ -11,7 +11,7 @@ de largura) antes de aparecer cortada ou pixelada em um compartilhamento
 no WhatsApp, no LinkedIn ou em qualquer outro lugar que renderize um card
 de link. Usa só a biblioteca padrão do Python.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -29,7 +29,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Cards de link no WhatsApp, no LinkedIn e em outras plataformas que mostram links compartilhados |
 | Limitações | Não executa JavaScript e não lê as dimensões de AVIF |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
@@ -140,9 +140,8 @@ AVIF não tem parsing de dimensão implementado aqui.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [O que é meta tags?](https://lucasferrazseo.com/glossario/meta-tags/) (verbete do glossário da Lucas Ferraz SEO): o que são meta tags, quais o Google usa e como conferir.
 - [Gerador de meta tags](https://lucasferrazseo.com/ferramentas/gerador-de-meta-tags/) (ferramenta on-line gratuita da Lucas Ferraz SEO): transforma 12 campos em title, description e Open Graph para copiar.
 
 ## Repositórios relacionados

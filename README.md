@@ -11,7 +11,7 @@ before it shows up cropped or pixelated when shared on WhatsApp, LinkedIn
 or anywhere else that renders a link card. It uses the Python standard
 library only.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 ## At a glance
 
@@ -29,7 +29,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Related surfaces | Link cards on WhatsApp, LinkedIn and other platforms that render shared links |
 | Limitations | It does not execute JavaScript and does not read AVIF dimensions |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
@@ -142,9 +142,8 @@ parsing is not implemented here.
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
-- [O que é meta tags?](https://lucasferrazseo.com/glossario/meta-tags/) (glossary entry, Lucas Ferraz SEO): what meta tags are, which ones Google uses and how to check them.
 - [Gerador de meta tags](https://lucasferrazseo.com/ferramentas/gerador-de-meta-tags/) (free online tool, Lucas Ferraz SEO): turns 12 fields into title, description and Open Graph tags ready to copy.
 
 ## Related repositories

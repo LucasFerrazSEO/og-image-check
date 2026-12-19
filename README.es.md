@@ -11,7 +11,7 @@ ancho y alto reales. Indica si la imagen cumple el mínimo recomendado
 en WhatsApp, LinkedIn o cualquier otro lugar que muestre una tarjeta de
 enlace. Usa solo la biblioteca estándar de Python.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
@@ -29,7 +29,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Tarjetas de enlace en WhatsApp, LinkedIn y otras plataformas que muestran enlaces compartidos |
 | Limitaciones | No ejecuta JavaScript y no lee las dimensiones de AVIF |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
@@ -143,9 +143,8 @@ WEBP. El análisis de dimensiones de AVIF no está implementado aquí.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [O que é meta tags?](https://lucasferrazseo.com/glossario/meta-tags/) (entrada del glosario de Lucas Ferraz SEO): qué son las meta tags, cuáles usa Google y cómo comprobarlas.
 - [Gerador de meta tags](https://lucasferrazseo.com/ferramentas/gerador-de-meta-tags/) (herramienta en línea gratuita de Lucas Ferraz SEO): convierte 12 campos en title, description y Open Graph listos para copiar.
 
 ## Repositorios relacionados
