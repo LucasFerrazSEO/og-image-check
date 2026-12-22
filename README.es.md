@@ -149,6 +149,8 @@ Esta página explica el tema con más detalle. Está escrita en portugués de Br
 
 ## Repositorios relacionados
 
+Dentro de WordPress, el plugin gratuito [Facilitated Routines](https://wordpress.org/plugins/facilitated-routines/) comprueba la imagen para compartir (og:image) en las páginas terminadas del sitio.
+
 Otros repositorios de código abierto del mismo autor:
 
 - [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure): CLI que estima el ancho del title y de la meta description en píxeles.

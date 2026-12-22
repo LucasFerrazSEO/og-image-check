@@ -146,6 +146,8 @@ Esta página explica o assunto com mais profundidade.
 
 ## Repositórios relacionados
 
+Dentro do WordPress, o plugin gratuito [Facilitated Routines](https://wordpress.org/plugins/facilitated-routines/) confere a imagem de compartilhamento (og:image) nas páginas prontas do site.
+
 Outros repositórios de código aberto do mesmo autor:
 
 - [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure): CLI que estima a largura do title e da meta description em pixels.

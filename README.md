@@ -148,6 +148,8 @@ This page explains the subject in more depth. It is written in Brazilian Portugu
 
 ## Related repositories
 
+Inside WordPress, the free plugin [Facilitated Routines](https://wordpress.org/plugins/facilitated-routines/) checks the image for sharing (og:image) in the finished pages of the site.
+
 Other open source repositories by the same author:
 
 - [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure): CLI that estimates title and meta description width in pixels.
